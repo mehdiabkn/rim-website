@@ -1,0 +1,74 @@
+/* Rim — site statique (HTML/CSS pur, aucune dépendance). Thème désert chaleureux. */
+:root{
+  --sand-1:#fdf6ea; --sand-2:#f6e6cb; --sand-3:#efd9b4;
+  --ink:#3a2c1a; --ink-soft:#7a6a52; --flame:#e07a2e; --flame-dark:#c15f18;
+  --card:#fffaf0; --line:rgba(58,44,26,.10); --navy:#16254a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.65; font-size:17px;
+  background:linear-gradient(180deg,var(--sand-1),var(--sand-2));
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--flame-dark); text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:860px; margin:0 auto; padding:0 20px}
+
+/* Barre de navigation */
+header.nav{position:sticky; top:0; z-index:10; backdrop-filter:blur(8px);
+  background:rgba(253,246,234,.82); border-bottom:1px solid var(--line)}
+.nav .container{display:flex; align-items:center; justify-content:space-between; height:62px}
+.brand{display:flex; align-items:center; gap:10px; font-weight:800; font-size:20px; color:var(--ink)}
+.brand .dot{width:26px; height:26px; border-radius:9px;
+  background:linear-gradient(135deg,var(--flame),#f0a84e); display:inline-block}
+.nav nav a{margin-left:18px; color:var(--ink-soft); font-weight:600; font-size:15px}
+.nav nav a:hover{color:var(--ink); text-decoration:none}
+
+/* Héros */
+.hero{padding:72px 0 48px; text-align:center}
+.hero h1{font-size:clamp(34px,6vw,52px); line-height:1.1; margin:.2em 0 .3em; letter-spacing:-.02em}
+.hero p.lead{font-size:20px; color:var(--ink-soft); max-width:620px; margin:0 auto 28px}
+.badge{display:inline-block; background:rgba(224,122,46,.12); color:var(--flame-dark);
+  font-weight:700; font-size:14px; padding:6px 14px; border-radius:999px; margin-bottom:18px}
+.cta{display:inline-block; background:var(--ink); color:#fff; font-weight:700;
+  padding:14px 26px; border-radius:14px; box-shadow:0 6px 0 rgba(58,44,26,.25)}
+.cta:hover{text-decoration:none; transform:translateY(1px); box-shadow:0 5px 0 rgba(58,44,26,.25)}
+
+/* Cartes de fonctionnalités */
+.features{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin:36px 0}
+.feature{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px;
+  box-shadow:0 4px 14px rgba(58,44,26,.05)}
+.feature h3{margin:.2em 0 .4em; font-size:18px}
+.feature p{margin:0; color:var(--ink-soft); font-size:15px}
+.ico{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:20px;font-weight:800;margin-bottom:12px;
+  background:linear-gradient(135deg,var(--flame),#f0a84e)}
+
+/* Pages de contenu (légal) */
+main.doc{padding:40px 0 20px}
+main.doc h1{font-size:34px; margin:0 0 6px}
+main.doc .updated{color:var(--ink-soft); font-size:14px; margin-bottom:28px}
+main.doc h2{font-size:22px; margin:34px 0 8px; padding-top:6px}
+main.doc h3{font-size:18px; margin:22px 0 6px}
+main.doc p,main.doc li{color:#4a3a26}
+main.doc ul{padding-left:22px}
+main.doc .card{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 22px; margin:18px 0}
+.todo{background:#fff4e2; border:1px dashed var(--flame); color:var(--flame-dark);
+  padding:2px 8px; border-radius:6px; font-weight:700; font-size:.92em}
+table{width:100%; border-collapse:collapse; margin:16px 0; font-size:15px}
+th,td{text-align:left; padding:10px 12px; border-bottom:1px solid var(--line)}
+th{color:var(--ink-soft); font-weight:700}
+
+/* Pied de page */
+footer{margin-top:60px; border-top:1px solid var(--line); background:rgba(255,250,240,.6)}
+footer .container{padding:28px 20px; display:flex; flex-wrap:wrap; gap:14px 28px;
+  align-items:center; justify-content:space-between}
+footer nav a{color:var(--ink-soft); font-weight:600; font-size:14px; margin-right:16px}
+footer .copy{color:var(--ink-soft); font-size:14px}
+@media (max-width:560px){
+  .nav nav a{margin-left:12px; font-size:14px}
+  body{font-size:16px}
+}
