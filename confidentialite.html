@@ -24,7 +24,7 @@
 <main class="doc">
   <div class="container">
     <h1>Politique de confidentialité</h1>
-    <p class="updated">Dernière mise à jour : 25 décembre 2026</p>
+    <p class="updated">Dernière mise à jour : 29 décembre 2026</p>
 
     <p>La présente politique explique quelles données l'application <strong>Rim</strong>, disponible sur iOS
       (App Store) et Android (Google Play) et éditée par ABK GROUP (le « nous »), traite, pourquoi, et quels sont vos droits. Nous appliquons le Règlement général sur la
@@ -54,8 +54,8 @@
       </tr>
       <tr>
         <td>Compte (optionnel)</td>
-        <td>Identifiant Apple ou Google, et le cas échéant prénom/e-mail transmis par « Se connecter avec Apple » (iOS) ou « Continuer avec Google » (Android)</td>
-        <td>Créer votre compte et synchroniser votre progression</td>
+        <td>Identifiant Apple ou Google, et le cas échéant prénom/e-mail transmis par « Se connecter avec Apple » (iOS) ou « Continuer avec Google » (iOS et Android) ; ou, si vous créez un compte par e-mail, votre adresse e-mail et votre mot de passe (conservé sous forme chiffrée, jamais en clair)</td>
+        <td>Créer votre compte, vous envoyer les e-mails liés au compte (confirmation de l'adresse, réinitialisation du mot de passe) et synchroniser votre progression</td>
       </tr>
       <tr>
         <td>Notifications</td>
@@ -78,7 +78,7 @@
 
     <h2>3. Fonctionnement local et synchronisation</h2>
     <p>Par défaut, votre progression est enregistrée <strong>localement sur votre appareil</strong>.
-      Si vous choisissez de <strong>vous connecter avec Apple ou avec Google</strong>, votre progression est également
+      Si vous choisissez de <strong>vous connecter avec Apple, avec Google ou avec une adresse e-mail</strong>, votre progression est également
       enregistrée dans notre base de données afin d'être synchronisée entre vos appareils. La connexion
       est facultative : l'application fonctionne sans compte.</p>
 
@@ -87,18 +87,20 @@
       prestataire d'intelligence artificielle pour transcription et évaluation. Cet extrait est utilisé
       uniquement pour vous renvoyer un résultat et n'est pas utilisé pour vous identifier. Si cette
       fonctionnalité est désactivée, l'évaluation se fait localement sur l'appareil, sans envoi.</p>
-    <p>Sur certains téléphones Android dépourvus de voix arabe, le texte arabe de l'exercice (une lettre, une
-      syllabe ou un mot du cours, sans donnée personnelle) peut être envoyé à un prestataire de synthèse vocale
-      afin de vous le faire entendre.</p>
+    <p>Sur Android, pour vous faire entendre un mot avec une voix arabe de qualité, ou lorsque le téléphone est
+      dépourvu de voix arabe, le texte arabe de l'exercice (une lettre, une syllabe ou un mot du cours, sans donnée
+      personnelle) peut être envoyé à un prestataire de synthèse vocale (ElevenLabs ou OpenAI). Votre voix n'est
+      jamais transmise à ElevenLabs.</p>
 
     <h2>5. Sous-traitants et destinataires</h2>
     <p>Nous faisons appel à des prestataires qui agissent pour notre compte :</p>
     <table>
       <tr><th>Prestataire</th><th>Rôle</th><th>Données concernées</th></tr>
-      <tr><td>Apple</td><td>Distribution, achats/abonnements, « Se connecter avec Apple »</td><td>Identifiants de compte, données d'achat</td></tr>
+      <tr><td>Apple</td><td>Distribution sur l'App Store, achats/abonnements, « Se connecter avec Apple »</td><td>Identifiants de compte, données d'achat</td></tr>
       <tr><td>Google</td><td>Distribution sur Google Play, achats/abonnements, « Continuer avec Google », synthèse vocale du système Android</td><td>Identifiants de compte, données d'achat</td></tr>
-      <tr><td>Supabase</td><td>Hébergement de la base de données (synchronisation, statistiques, messages)</td><td>Profil, progression, identifiant de compte, statistiques d'utilisation, messages</td></tr>
+      <tr><td>Supabase</td><td>Hébergement de la base de données et des comptes (authentification, synchronisation, statistiques, messages)</td><td>Profil, progression, identifiant de compte, adresse e-mail et mot de passe chiffré des comptes par e-mail, statistiques d'utilisation, messages</td></tr>
       <tr><td>OpenAI</td><td>Transcription / évaluation de la prononciation, synthèse vocale</td><td>Extraits audio des exercices vocaux, texte arabe des exercices</td></tr>
+      <tr><td>ElevenLabs</td><td>Synthèse vocale (voix arabe des mots du cours)</td><td>Texte arabe des exercices, sans donnée personnelle</td></tr>
       <tr><td>Telegram</td><td>Acheminement de vos messages « Nous écrire » vers notre équipe</td><td>Contenu des messages envoyés</td></tr>
       <tr><td>RevenueCat</td><td>Suivi des abonnements souscrits sur l'App Store et Google Play</td><td>Identifiant technique, abonnement souscrit et dates</td></tr>
     </table>
