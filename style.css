@@ -68,6 +68,7 @@ footer .container{padding:28px 20px; display:flex; flex-wrap:wrap; gap:14px 28px
   align-items:center; justify-content:space-between}
 footer nav a{color:var(--ink-soft); font-weight:600; font-size:14px; margin-right:16px}
 footer .copy{color:var(--ink-soft); font-size:14px}
+footer .lang{color:var(--ink-soft); font-size:14px; font-weight:600}
 @media (max-width:560px){
   .nav nav a{margin-left:12px; font-size:14px}
   body{font-size:16px}
